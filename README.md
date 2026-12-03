@@ -3,6 +3,7 @@
 Static seed-view HTML exported from the local agentic-video-testing app.
 
 - Site: https://zrondos-ai.github.io/avt-pages/
+- Keyframe Repose: v1 Suite (suite 760, by source): https://zrondos-ai.github.io/avt-pages/evals/keyframe-repose/suite-760/
 - Annotation snapshot (tonystark96: Tomatina & Blake): https://zrondos-ai.github.io/avt-pages/projects/4LXqJsO3a01bN1dGegTD4J/
 - Generate snapshot (Alice / Snoop Frogg, run 478): https://zrondos-ai.github.io/avt-pages/generate/24gadlFQ8CPMbr5wiWpBcP/478/
 - Generate UI snapshot (design feedback): https://zrondos-ai.github.io/avt-pages/generate/5iek4jluvBC8krJrkM0aF1/450/
