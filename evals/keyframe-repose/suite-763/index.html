@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keyframe Repose Eval</title>
+  <style>
+    :root {
+      --bg:#0f1115; --panel:#171a21; --ink:#e6e8ee; --mut:#9aa3b2;
+      --line:#2a2f3a; --acc:#6ea8fe; --ok:#3fb950;
+      --mono:"SF Mono",ui-monospace,Menlo,Consolas,monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin:0; background:var(--bg); color:var(--ink);
+      font:14px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;
+    }
+    .wrap { width:min(1280px,94%); margin:0 auto; padding:28px 0 80px; }
+    h1 { font-size:22px; margin:0 0 6px; }
+    h2 { font-size:16px; margin:0; }
+    .sub { color:var(--mut); margin:0 0 22px; }
+    .mono { font-family:var(--mono); font-size:12px; }
+    .muted { color:var(--mut); }
+    .label {
+      color:var(--mut); font-size:11px; font-weight:600;
+      letter-spacing:.04em; text-transform:uppercase; margin:0 0 8px;
+    }
+    .pill {
+      display:inline-block; font-size:11px; font-weight:600;
+      padding:2px 8px; border-radius:999px; background:#243044; color:var(--acc);
+    }
+    .group {
+      background:var(--panel); border:1px solid var(--line);
+      border-radius:12px; padding:16px; margin:0 0 18px;
+    }
+    .group-head {
+      display:flex; align-items:baseline; justify-content:space-between;
+      gap:12px; margin:0 0 14px; flex-wrap:wrap;
+    }
+    .source-row {
+      display:grid; grid-template-columns:minmax(180px,280px) 1fr;
+      gap:16px; margin:0 0 16px;
+    }
+    .source-media img, .repose-media img {
+      display:block; width:100%; height:auto; max-height:420px;
+      object-fit:contain; background:#050608; border:1px solid var(--line);
+      border-radius:8px;
+    }
+    .desc {
+      margin:0; white-space:pre-wrap; word-break:break-word;
+      background:#0b0d11; border:1px solid var(--line); border-radius:8px;
+      padding:12px; max-height:360px; overflow:auto; font-size:13px; line-height:1.45;
+    }
+    .repose-grid {
+      display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+      gap:12px;
+    }
+    .repose {
+      border:1px solid var(--line); border-radius:10px; overflow:hidden;
+      background:#12151c;
+    }
+    .repose-media { background:#050608; }
+    .repose-meta { padding:10px 12px 12px; }
+    .repose-title {
+      display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin:0 0 4px;
+    }
+    .desc-label {
+      color:var(--mut); font-size:11px; font-weight:600;
+      letter-spacing:.04em; text-transform:uppercase; margin:10px 0 6px;
+    }
+    .missing {
+      min-height:160px; display:flex; align-items:center; justify-content:center;
+      color:var(--mut); background:#050608; border:1px dashed var(--line);
+      border-radius:8px;
+    }
+    .errors {
+      margin:0 0 18px; padding:12px 14px; border:1px solid #5a3030;
+      background:#241818; border-radius:10px; color:#ffb4b4;
+    }
+    .errors ul { margin:8px 0 0; padding-left:18px; }
+    @media (max-width:800px) {
+      .source-row { grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Keyframe Repose Eval</h1>
+    <p class="sub">
+      Suite #763 · 43 cases ·
+      1 source keyframe ·
+      grouped by starting frame · generated 2026-12-04 23:26 UTC
+    </p>
+    
+    
+    <section class="group" id="source-1">
+      <header class="group-head">
+        <h2>Source (unresolved)</h2>
+        <span class="muted">43 reposes</span>
+      </header>
+      <div class="source-row">
+        <div class="source-media">
+          <div class="label">Starting keyframe</div>
+          <div class="missing">No source image</div>
+        </div>
+        <div class="source-copy">
+          <div class="label">Initial keyframe description</div>
+          <pre class="desc">(none)</pre>
+        </div>
+      </div>
+      <div class="repose-grid">
+        
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24357-bdde-7b87-96e8-715bf0db3d98" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24357-bdde-7b87-96e8-715bf0db3d98" alt="case #4049" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_0</span>
+              <span class="mono">case #4049</span>
+            </div>
+            <div class="muted mono">kf repose · clip 0 · theubereatsguy · shot_2</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Shot of [character:theubereatsguy] facing the closed entrance door with [prop:prop_delivery_bag] in his left hand. [character:theubereatsguy] appears centered in the foreground with an attentive expression, standing on the concrete porch, torso and gaze toward the door. [prop:prop_delivery_bag] hangs beside his waist, folded at the top. The dark-green door and aged casing occupy the adjoining plane. LIGHTING AND TIME: Nighttime; warm amber artificial sconce light from the exterior wall fixture at 2700K casting soft downlight, contrasted with deep indigo ambient outdoor shadows.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24357-bddf-7ab0-8dae-39752ea616cd" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24357-bddf-7ab0-8dae-39752ea616cd" alt="case #4048" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_3</span>
+              <span class="mono">case #4048</span>
+            </div>
+            <div class="muted mono">kf repose · clip 2 · snoopfroggy · shot_6</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Right Medium Wide Two Shot of [character:snoopfroggy] inside the entrance and [character:theubereatsguy] offering [prop:prop_delivery_bag]. [character:snoopfroggy] appears screen-right in the midground with a relaxed smile, facing [character:theubereatsguy], one hand on the door. [character:theubereatsguy] appears screen-left in the foreground with raised eyebrows, standing outside with his right palm up. [character:snoopfroggy]&#x27;s crown reaches [character:theubereatsguy]&#x27;s chest. [prop:prop_joint] rests behind the frog ear; [prop:prop_delivery_bag] hangs forward in the left hand. Smoke crosses the threshold. LIGHTING AND TIME: Nighttime; warm amber artificial sconce light from the exterior wall fixture at 2700K casting soft downlight, contrasted with deep indigo ambient outdoor shadows.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24357-bddf-7ab0-8dae-39752ea616cd" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24357-bddf-7ab0-8dae-39752ea616cd" alt="case #4047" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_3</span>
+              <span class="mono">case #4047</span>
+            </div>
+            <div class="muted mono">kf repose · clip 2 · snoopfroggy · shot_8</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Right Medium Wide Two Shot of [character:snoopfroggy] inside the entrance and [character:theubereatsguy] offering [prop:prop_delivery_bag]. [character:snoopfroggy] appears screen-right in the midground with a relaxed smile, facing [character:theubereatsguy], one hand on the door. [character:theubereatsguy] appears screen-left in the foreground with raised eyebrows, standing outside with his right palm up. [character:snoopfroggy]&#x27;s crown reaches [character:theubereatsguy]&#x27;s chest. [prop:prop_joint] rests behind the frog ear; [prop:prop_delivery_bag] hangs forward in the left hand. Smoke crosses the threshold. LIGHTING AND TIME: Nighttime; warm amber artificial sconce light from the exterior wall fixture at 2700K casting soft downlight, contrasted with deep indigo ambient outdoor shadows.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24357-b90a-7a92-a858-5f8a2e42f509" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24357-b90a-7a92-a858-5f8a2e42f509" alt="case #4046" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_8</span>
+              <span class="mono">case #4046</span>
+            </div>
+            <div class="muted mono">kf repose · clip 5 · 4 chars · shot_13</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Wide Shot of [character:snoopfroggy] at the entrance, [character:queendominique] and [character:sosadsosexy] beside the sofa, and [character:theubereatsguy] visible beyond the open threshold. [character:snoopfroggy] appears screen-left in the background with a loose smile, arm extended toward the room. [character:theubereatsguy] appears beside the entrance with a broad smile, facing inward and holding [prop:prop_delivery_bag] and [prop:prop_joint]. [character:queendominique] appears centered in the midground with a composed expression, facing [character:sosadsosexy] and holding [prop:prop_party_cup]. [character:sosadsosexy] appears screen-right in the midground with a reserved expression, facing [character:queendominique], hands empty. [character:queendominique]&#x27;s crown reaches [character:theubereatsguy]&#x27;s eyebrows; [character:sosadsosexy]&#x27;s crown reaches [character:theubereatsguy]&#x27;s mouth; [character:snoopfroggy]&#x27;s crown reaches [character:theubereatsguy]&#x27;s chest. [character:sosadsosexy]&#x27;s eyeline is slightly below [character:queendominique]&#x27;s; [character:snoopfroggy]&#x27;s crown is below the shoulders of [character:queendominique] and [character:sosadsosexy]. The sofa, glass table, recliner, and clear hardwood lane occupy the room beneath layered smoke. LIGHTING AND TIME: Nighttime interior; saturated purple and magenta mood lighting from concealed LED strips behind crown molding, mixed with warm 3000K tungsten lamp light and thick atmospheric white smoke haze diffusing beams.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24357-b90a-7a92-a858-5f8a2e42f509" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24357-b90a-7a92-a858-5f8a2e42f509" alt="case #4045" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_8</span>
+              <span class="mono">case #4045</span>
+            </div>
+            <div class="muted mono">kf repose · clip 5 · 4 chars · shot_15</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Wide Shot of [character:snoopfroggy] at the entrance, [character:queendominique] and [character:sosadsosexy] beside the sofa, and [character:theubereatsguy] visible beyond the open threshold. [character:snoopfroggy] appears screen-left in the background with a loose smile, arm extended toward the room. [character:theubereatsguy] appears beside the entrance with a broad smile, facing inward and holding [prop:prop_delivery_bag] and [prop:prop_joint]. [character:queendominique] appears centered in the midground with a composed expression, facing [character:sosadsosexy] and holding [prop:prop_party_cup]. [character:sosadsosexy] appears screen-right in the midground with a reserved expression, facing [character:queendominique], hands empty. [character:queendominique]&#x27;s crown reaches [character:theubereatsguy]&#x27;s eyebrows; [character:sosadsosexy]&#x27;s crown reaches [character:theubereatsguy]&#x27;s mouth; [character:snoopfroggy]&#x27;s crown reaches [character:theubereatsguy]&#x27;s chest. [character:sosadsosexy]&#x27;s eyeline is slightly below [character:queendominique]&#x27;s; [character:snoopfroggy]&#x27;s crown is below the shoulders of [character:queendominique] and [character:sosadsosexy]. The sofa, glass table, recliner, and clear hardwood lane occupy the room beneath layered smoke. LIGHTING AND TIME: Nighttime interior; saturated purple and magenta mood lighting from concealed LED strips behind crown molding, mixed with warm 3000K tungsten lamp light and thick atmospheric white smoke haze diffusing beams.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24357-b90a-759a-8fd7-e98a56798f20" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24357-b90a-759a-8fd7-e98a56798f20" alt="case #4044" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_16</span>
+              <span class="mono">case #4044</span>
+            </div>
+            <div class="muted mono">kf repose · clip 9 · 2 chars · shot_19</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Shot of [character:sosadsosexy] facing [character:queendominique], [character:theubereatsguy] nearby, and [character:snoopfroggy] reclining. [character:sosadsosexy] appears screen-right with narrowed eyes, hands lowered by the sofa. [character:queendominique] appears centered with a tight mouth, left hand raised and [prop:prop_party_cup] right. [character:theubereatsguy] appears screen-left holding [prop:prop_delivery_bag] and [prop:prop_joint]. [character:snoopfroggy] appears in the recliner with [prop:prop_gin_bottle] left and cap right. [character:queendominique]&#x27;s crown reaches [character:theubereatsguy]&#x27;s eyebrows; [character:sosadsosexy]&#x27;s crown reaches [character:theubereatsguy]&#x27;s mouth and her eyeline is below [character:queendominique]&#x27;s. Reclining [character:snoopfroggy]&#x27;s crown is below each standing figure&#x27;s waist. The clear rug lies beside the glass table. LIGHTING AND TIME: Nighttime interior; saturated purple and magenta mood lighting from concealed LED strips behind crown molding, mixed with warm 3000K tungsten lamp light and thick atmospheric white smoke haze diffusing beams.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24357-b90a-759a-8fd7-e98a56798f20" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24357-b90a-759a-8fd7-e98a56798f20" alt="case #4043" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_16</span>
+              <span class="mono">case #4043</span>
+            </div>
+            <div class="muted mono">kf repose · clip 9 · 2 chars · shot_24</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Shot of [character:sosadsosexy] facing [character:queendominique], [character:theubereatsguy] nearby, and [character:snoopfroggy] reclining. [character:sosadsosexy] appears screen-right with narrowed eyes, hands lowered by the sofa. [character:queendominique] appears centered with a tight mouth, left hand raised and [prop:prop_party_cup] right. [character:theubereatsguy] appears screen-left holding [prop:prop_delivery_bag] and [prop:prop_joint]. [character:snoopfroggy] appears in the recliner with [prop:prop_gin_bottle] left and cap right. [character:queendominique]&#x27;s crown reaches [character:theubereatsguy]&#x27;s eyebrows; [character:sosadsosexy]&#x27;s crown reaches [character:theubereatsguy]&#x27;s mouth and her eyeline is below [character:queendominique]&#x27;s. Reclining [character:snoopfroggy]&#x27;s crown is below each standing figure&#x27;s waist. The clear rug lies beside the glass table. LIGHTING AND TIME: Nighttime interior; saturated purple and magenta mood lighting from concealed LED strips behind crown molding, mixed with warm 3000K tungsten lamp light and thick atmospheric white smoke haze diffusing beams.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a2434e-f7b8-7253-8b3e-746c1a63e41f" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a2434e-f7b8-7253-8b3e-746c1a63e41f" alt="case #4042" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_0</span>
+              <span class="mono">case #4042</span>
+            </div>
+            <div class="muted mono">kf repose · clip 0 · queendominique · shot_3</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Two Shot of [character:queendominique] reclining and [character:theubereatsguy] standing beside the foot of the primary lounge chair. [character:queendominique] appears screen-left in the midground with a confident expression, reclining toward [character:theubereatsguy], one hand at the armrest and [prop:prop_sunglasses] on her nose. [character:theubereatsguy] appears screen-right in the midground with an expectant expression, standing toward [character:queendominique] and holding [prop:prop_insulated_bag] in both hands. Reclining [character:queendominique]&#x27;s crown is below standing [character:theubereatsguy]&#x27;s belt. [prop:prop_sushi_platter] rests open and full on the adjacent glass table beside the drinks. Limestone pavers and the pool coping frame the chairs. LIGHTING AND TIME: Bright natural mid-afternoon sunlight casting crisp, defined shadows on the pale limestone pavement, with ambient bounce light radiating off the shimmering turquoise pool surface.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a2434e-f795-707c-b20f-3a6e39aeaaff" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a2434e-f795-707c-b20f-3a6e39aeaaff" alt="case #4041" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_13</span>
+              <span class="mono">case #4041</span>
+            </div>
+            <div class="muted mono">kf repose · clip 6 · queendominique · shot_15</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Shot of [character:queendominique] standing beside the chair and [character:theubereatsguy] and [character:hadesofficial] near the water. [character:queendominique] appears screen-left in the midground with jaw clamped, fists beside her hips and eyes on the pool, [prop:prop_sunglasses] in her hair. [character:theubereatsguy] appears centered in the midground with torn collar gathered in one hand, other hand pointing toward [character:hadesofficial]. [character:hadesofficial] appears screen-right in the midground damp-faced with hands free and dark aura, facing the chair. [character:theubereatsguy]&#x27;s crown reaches [character:hadesofficial]&#x27;s mouth. [character:queendominique]&#x27;s crown reaches [character:hadesofficial]&#x27;s shoulder. [character:queendominique]&#x27;s eyeline sits below [character:theubereatsguy]&#x27;s eyeline. [prop:prop_insulated_bag] stands beside the chair&#x27;s foot; [prop:prop_sushi_platter] floats overturned among loose rolls beside the coping. The fallen table and clear route to the arch remain visible. LIGHTING AND TIME: Bright natural mid-afternoon sunlight casting crisp, defined shadows on the pale limestone pavement, with ambient bounce light radiating off the shimmering turquoise pool surface.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a2434a-b75a-7913-bd2b-36ff4e921af4" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a2434a-b75a-7913-bd2b-36ff4e921af4" alt="case #4040" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_0</span>
+              <span class="mono">case #4040</span>
+            </div>
+            <div class="muted mono">kf repose · clip 0 · queendominique · shot_3</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Two Shot of [character:queendominique] reclining and [character:theubereatsguy] standing beside the central lounger. [character:queendominique] appears screen-left in the foreground with a relaxed expression, supported by the cushion, torso and gaze directed toward [character:theubereatsguy], hands free. [character:theubereatsguy] appears screen-right in the midground with an easy expression, facing [character:queendominique] and holding [prop:prop_delivery_bag] in his right hand. Reclining [character:queendominique]&#x27;s head is below standing [character:theubereatsguy]&#x27;s belt. [prop:prop_designer_sunglasses] covers her eyes, intact. [prop:prop_delivery_bag] hangs closed beside his thigh. [prop:prop_sushi_platter] rests full on the low side table beside the white cushion. Travertine tiles surround the lounger, with pool coping beyond. LIGHTING AND TIME: Bright midday sun overhead casting hard crisp shadows beneath the loungers, intense warm 5600K daylight with water surface refractions dancing across the white cushions.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a2434a-b759-7bfe-8bd6-7d1107c3d412" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a2434a-b759-7bfe-8bd6-7d1107c3d412" alt="case #4039" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_4</span>
+              <span class="mono">case #4039</span>
+            </div>
+            <div class="muted mono">kf repose · clip 3 · queendominique · shot_7</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Shot of [character:queendominique] leaning forward on the central lounger, [character:theubereatsguy] beside it and [character:hadesofficial] nearby. [character:queendominique] appears screen-left in the foreground with a small smile, supported by the cushion, fingertip on the table platter and gaze toward [character:theubereatsguy]. [character:theubereatsguy] appears centered in the midground with a grin, standing beside the lounger with empty hands. [character:hadesofficial] appears screen-right in the midground with a tight jaw, standing facing [character:theubereatsguy], fists at his sides. [character:theubereatsguy]&#x27;s crown reaches [character:hadesofficial]&#x27;s eyebrows. Reclining [character:queendominique]&#x27;s head is below standing [character:theubereatsguy]&#x27;s belt and standing [character:hadesofficial]&#x27;s belt. [prop:prop_designer_sunglasses] rests low on her nose. [prop:prop_sushi_platter] sits full on the low table; [prop:prop_delivery_bag] rests closed on the tiles beside the lounger. The open gate is beyond the clear deck. LIGHTING AND TIME: Bright midday sun overhead casting hard crisp shadows beneath the loungers, intense warm 5600K daylight with water surface refractions dancing across the white cushions.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a2434a-b82d-7e04-b923-2b679d67540f" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a2434a-b82d-7e04-b923-2b679d67540f" alt="case #4038" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_13</span>
+              <span class="mono">case #4038</span>
+            </div>
+            <div class="muted mono">kf repose · clip 9 · 3 chars · shot_15</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Wide Shot of [character:queendominique] standing beside kneeling [character:theubereatsguy] and standing [character:hadesofficial]. [character:queendominique] appears screen-left in the foreground with wide eyes, fists beside her hips and gaze on [character:hadesofficial]. [character:theubereatsguy] appears centered in the midground kneeling beside the lounger, wet clothes, split lip, residual mouth blood and a smear on his lowered right hand. [character:hadesofficial] appears screen-right in the midground beside the overturned table, right finger aimed at [character:theubereatsguy], gaze on [character:queendominique], wet clothing and torn shoulder seam visible. [character:queendominique]&#x27;s crown reaches standing [character:hadesofficial]&#x27;s mouth. Kneeling [character:theubereatsguy]&#x27;s crown lies near standing [character:queendominique]&#x27;s waist and standing [character:hadesofficial]&#x27;s hip. [prop:prop_delivery_bag] rests closed beside the lounger. [prop:prop_sushi_platter] rests upside down on the coping. [prop:prop_designer_sunglasses] rests low on her nose. The clear deck runs past the lounger toward the open glass gate. LIGHTING AND TIME: Bright midday sun overhead casting hard crisp shadows beneath the loungers, intense warm 5600K daylight with water surface refractions dancing across the white cushions.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24323-7524-7158-8769-541a08a71b68" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24323-7524-7158-8769-541a08a71b68" alt="case #4037" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_0</span>
+              <span class="mono">case #4037</span>
+            </div>
+            <div class="muted mono">kf repose · clip 0 · gigabuns · shot_6</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Wide Shot of [character:gigabuns] crouched beside the dumpster, [character:thug_leader] standing in the lane, and [character:thug_left] and [character:thug_right] at opposite walls. [character:gigabuns] appears at the dumpster with his left arm on his knee and [prop:prop_chrome_pistol] in his right hand, existing left-sleeve tear visible, eyes down the lane. [character:thug_leader] appears farther along the lane facing the dumpster with [prop:prop_submachine_gun] low. [character:thug_left] appears beside the fire escape holding [prop:prop_thug_pistol_1]. [character:thug_right] appears beside the opposite wall holding [prop:prop_thug_pistol_2]. The three standing gunmen have equal eyelines; crouched [character:gigabuns]&#x27;s crown lies below [character:thug_leader]&#x27;s waist. Wet cobblestones separate the dumpster and fire escape. LIGHTING AND TIME: Nighttime. High-pressure sodium vapor wall sconce mounted high on the west wall casts high-contrast amber-yellow wash downward; cool blue-white ambient backlight filters from the cloudy sky and distant streetlights.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24323-7595-7546-819c-55a1c6102699" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24323-7595-7546-819c-55a1c6102699" alt="case #4036" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_15</span>
+              <span class="mono">case #4036</span>
+            </div>
+            <div class="muted mono">kf repose · clip 6 · 2 chars · shot_18</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Wide Shot of [character:gigabuns] leaning against the bricks and [character:eboynos] standing in the lane. [character:gigabuns] appears by the dumpster, right hand on his bloody left bicep beneath torn fabric. [character:eboynos] appears facing the wound, one clawed hand at his choker, wings behind him. Standing, [character:gigabuns]&#x27;s crown reaches [character:eboynos]&#x27;s chin; his current bend lowers it. [prop:prop_chrome_pistol] lies below the wall; [prop:prop_submachine_gun], [prop:prop_thug_pistol_1], and [prop:prop_thug_pistol_2] rest in the central lane. LIGHTING AND TIME: Nighttime. High-pressure sodium vapor wall sconce mounted high on the west wall casts high-contrast amber-yellow wash downward; cool blue-white ambient backlight filters from the cloudy sky and distant streetlights.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24321-5c59-7299-804d-995a974b4186" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24321-5c59-7299-804d-995a974b4186" alt="case #4035" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_4</span>
+              <span class="mono">case #4035</span>
+            </div>
+            <div class="muted mono">kf repose · clip 1 · 2 chars · shot_8</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Two Shot of [character:satanrules] reclining and [character:hadesofficial] steepling his fingers across the table. [character:satanrules] appears screen-left in the foreground, relaxed on the south bench facing [character:hadesofficial]. [character:hadesofficial] appears screen-right in the midground, upright on the north bench facing [character:satanrules], elbows supported. Seated, [character:hadesofficial]&#x27;s eyeline is slightly lower when the torsos are equally upright. [prop:prop_brass_candlestick] stands lit between them; [prop:prop_flower_vase] stands alongside; [prop:prop_wine_glass_satan] and [prop:prop_wine_glass_hades] rest before the respective seats, one-third full. Mahogany and velvet enclose the booth. LIGHTING AND TIME: Evening interior illumination. Dim and romantic atmosphere created by low-intensity warm 2400K overhead string lights, scattered flickering candle points throughout the room, and warm accent sconces on the dark wood panels, with exterior windows showing deep blue twilight.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24321-5c59-7299-804d-995a974b4186" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24321-5c59-7299-804d-995a974b4186" alt="case #4034" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_4</span>
+              <span class="mono">case #4034</span>
+            </div>
+            <div class="muted mono">kf repose · clip 1 · 2 chars · shot_11</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Two Shot of [character:satanrules] reclining and [character:hadesofficial] steepling his fingers across the table. [character:satanrules] appears screen-left in the foreground, relaxed on the south bench facing [character:hadesofficial]. [character:hadesofficial] appears screen-right in the midground, upright on the north bench facing [character:satanrules], elbows supported. Seated, [character:hadesofficial]&#x27;s eyeline is slightly lower when the torsos are equally upright. [prop:prop_brass_candlestick] stands lit between them; [prop:prop_flower_vase] stands alongside; [prop:prop_wine_glass_satan] and [prop:prop_wine_glass_hades] rest before the respective seats, one-third full. Mahogany and velvet enclose the booth. LIGHTING AND TIME: Evening interior illumination. Dim and romantic atmosphere created by low-intensity warm 2400K overhead string lights, scattered flickering candle points throughout the room, and warm accent sconces on the dark wood panels, with exterior windows showing deep blue twilight.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24321-5c59-7299-804d-995a974b4186" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24321-5c59-7299-804d-995a974b4186" alt="case #4033" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_4</span>
+              <span class="mono">case #4033</span>
+            </div>
+            <div class="muted mono">kf repose · clip 1 · 2 chars · shot_14</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Two Shot of [character:satanrules] reclining and [character:hadesofficial] steepling his fingers across the table. [character:satanrules] appears screen-left in the foreground, relaxed on the south bench facing [character:hadesofficial]. [character:hadesofficial] appears screen-right in the midground, upright on the north bench facing [character:satanrules], elbows supported. Seated, [character:hadesofficial]&#x27;s eyeline is slightly lower when the torsos are equally upright. [prop:prop_brass_candlestick] stands lit between them; [prop:prop_flower_vase] stands alongside; [prop:prop_wine_glass_satan] and [prop:prop_wine_glass_hades] rest before the respective seats, one-third full. Mahogany and velvet enclose the booth. LIGHTING AND TIME: Evening interior illumination. Dim and romantic atmosphere created by low-intensity warm 2400K overhead string lights, scattered flickering candle points throughout the room, and warm accent sconces on the dark wood panels, with exterior windows showing deep blue twilight.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24321-5c59-7299-804d-995a974b4186" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24321-5c59-7299-804d-995a974b4186" alt="case #4032" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_4</span>
+              <span class="mono">case #4032</span>
+            </div>
+            <div class="muted mono">kf repose · clip 1 · 2 chars · shot_17</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Two Shot of [character:satanrules] reclining and [character:hadesofficial] steepling his fingers across the table. [character:satanrules] appears screen-left in the foreground, relaxed on the south bench facing [character:hadesofficial]. [character:hadesofficial] appears screen-right in the midground, upright on the north bench facing [character:satanrules], elbows supported. Seated, [character:hadesofficial]&#x27;s eyeline is slightly lower when the torsos are equally upright. [prop:prop_brass_candlestick] stands lit between them; [prop:prop_flower_vase] stands alongside; [prop:prop_wine_glass_satan] and [prop:prop_wine_glass_hades] rest before the respective seats, one-third full. Mahogany and velvet enclose the booth. LIGHTING AND TIME: Evening interior illumination. Dim and romantic atmosphere created by low-intensity warm 2400K overhead string lights, scattered flickering candle points throughout the room, and warm accent sconces on the dark wood panels, with exterior windows showing deep blue twilight.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24321-5c59-7299-804d-995a974b4186" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24321-5c59-7299-804d-995a974b4186" alt="case #4031" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_4</span>
+              <span class="mono">case #4031</span>
+            </div>
+            <div class="muted mono">kf repose · clip 1 · 2 chars · shot_20</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Two Shot of [character:satanrules] reclining and [character:hadesofficial] steepling his fingers across the table. [character:satanrules] appears screen-left in the foreground, relaxed on the south bench facing [character:hadesofficial]. [character:hadesofficial] appears screen-right in the midground, upright on the north bench facing [character:satanrules], elbows supported. Seated, [character:hadesofficial]&#x27;s eyeline is slightly lower when the torsos are equally upright. [prop:prop_brass_candlestick] stands lit between them; [prop:prop_flower_vase] stands alongside; [prop:prop_wine_glass_satan] and [prop:prop_wine_glass_hades] rest before the respective seats, one-third full. Mahogany and velvet enclose the booth. LIGHTING AND TIME: Evening interior illumination. Dim and romantic atmosphere created by low-intensity warm 2400K overhead string lights, scattered flickering candle points throughout the room, and warm accent sconces on the dark wood panels, with exterior windows showing deep blue twilight.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24321-5c59-7299-804d-995a974b4186" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24321-5c59-7299-804d-995a974b4186" alt="case #4030" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_4</span>
+              <span class="mono">case #4030</span>
+            </div>
+            <div class="muted mono">kf repose · clip 1 · 2 chars · shot_23</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Two Shot of [character:satanrules] reclining and [character:hadesofficial] steepling his fingers across the table. [character:satanrules] appears screen-left in the foreground, relaxed on the south bench facing [character:hadesofficial]. [character:hadesofficial] appears screen-right in the midground, upright on the north bench facing [character:satanrules], elbows supported. Seated, [character:hadesofficial]&#x27;s eyeline is slightly lower when the torsos are equally upright. [prop:prop_brass_candlestick] stands lit between them; [prop:prop_flower_vase] stands alongside; [prop:prop_wine_glass_satan] and [prop:prop_wine_glass_hades] rest before the respective seats, one-third full. Mahogany and velvet enclose the booth. LIGHTING AND TIME: Evening interior illumination. Dim and romantic atmosphere created by low-intensity warm 2400K overhead string lights, scattered flickering candle points throughout the room, and warm accent sconces on the dark wood panels, with exterior windows showing deep blue twilight.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24321-5c59-7299-804d-995a974b4186" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24321-5c59-7299-804d-995a974b4186" alt="case #4029" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_4</span>
+              <span class="mono">case #4029</span>
+            </div>
+            <div class="muted mono">kf repose · clip 1 · 2 chars · shot_26</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Two Shot of [character:satanrules] reclining and [character:hadesofficial] steepling his fingers across the table. [character:satanrules] appears screen-left in the foreground, relaxed on the south bench facing [character:hadesofficial]. [character:hadesofficial] appears screen-right in the midground, upright on the north bench facing [character:satanrules], elbows supported. Seated, [character:hadesofficial]&#x27;s eyeline is slightly lower when the torsos are equally upright. [prop:prop_brass_candlestick] stands lit between them; [prop:prop_flower_vase] stands alongside; [prop:prop_wine_glass_satan] and [prop:prop_wine_glass_hades] rest before the respective seats, one-third full. Mahogany and velvet enclose the booth. LIGHTING AND TIME: Evening interior illumination. Dim and romantic atmosphere created by low-intensity warm 2400K overhead string lights, scattered flickering candle points throughout the room, and warm accent sconces on the dark wood panels, with exterior windows showing deep blue twilight.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24321-5c59-7299-804d-995a974b4186" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24321-5c59-7299-804d-995a974b4186" alt="case #4028" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_4</span>
+              <span class="mono">case #4028</span>
+            </div>
+            <div class="muted mono">kf repose · clip 1 · 2 chars · shot_29</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Two Shot of [character:satanrules] reclining and [character:hadesofficial] steepling his fingers across the table. [character:satanrules] appears screen-left in the foreground, relaxed on the south bench facing [character:hadesofficial]. [character:hadesofficial] appears screen-right in the midground, upright on the north bench facing [character:satanrules], elbows supported. Seated, [character:hadesofficial]&#x27;s eyeline is slightly lower when the torsos are equally upright. [prop:prop_brass_candlestick] stands lit between them; [prop:prop_flower_vase] stands alongside; [prop:prop_wine_glass_satan] and [prop:prop_wine_glass_hades] rest before the respective seats, one-third full. Mahogany and velvet enclose the booth. LIGHTING AND TIME: Evening interior illumination. Dim and romantic atmosphere created by low-intensity warm 2400K overhead string lights, scattered flickering candle points throughout the room, and warm accent sconces on the dark wood panels, with exterior windows showing deep blue twilight.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24321-623c-7013-9cdd-0b410fb24357" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24321-623c-7013-9cdd-0b410fb24357" alt="case #4027" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_0</span>
+              <span class="mono">case #4027</span>
+            </div>
+            <div class="muted mono">kf repose · clip 0 · 3 chars · shot_32</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Wide Shot of [character:satanrules] and [character:hadesofficial] seated across the table, with [character:extras_diners] at distant tables. [character:satanrules] appears screen-left in the midground, seated on the south bench facing the opposite bench with a relaxed expression. [character:hadesofficial] appears screen-right in the midground, seated on the north bench facing the opposite bench with a reserved expression. [character:extras_diners] appears in the background as a softly defocused group seated facing one another. Seated, [character:hadesofficial]&#x27;s eyeline lies slightly below [character:satanrules]&#x27;s; the distant seated [character:extras_diners] is subordinate in apparent height to both foreground figures. [prop:prop_brass_candlestick] is centered and lit; [prop:prop_flower_vase] stands beside it; [prop:prop_wine_glass_satan] and [prop:prop_wine_glass_hades] stand before their respective seats, one-third full. Opposing tufted benches, mahogany panels and ceiling strings establish the booth. LIGHTING AND TIME: Evening interior illumination. Dim and romantic atmosphere created by low-intensity warm 2400K overhead string lights, scattered flickering candle points throughout the room, and warm accent sconces on the dark wood panels, with exterior windows showing deep blue twilight.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a2431f-ad7b-7605-8a67-44dbb7317b23" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a2431f-ad7b-7605-8a67-44dbb7317b23" alt="case #4026" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_10</span>
+              <span class="mono">case #4026</span>
+            </div>
+            <div class="muted mono">kf repose · clip 3 · ginzclone · shot_12</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front-Left Quarter View Wide Shot of [character:ginzclone] behind the newly dressed [character:epicwizard], [character:queendominique] beside the approach, and [character:balrog] beyond. [character:ginzclone] appears screen-left foreground, left hand extended and right hand on planted [prop:prop_traveler_staff]. [character:epicwizard] appears centered midground in his transformed cocktail dress, shoulders exposed, left hand raised and right hand on [prop:prop_gnarled_staff]. [character:queendominique] appears screen-right foreground, clear cheek and sooty fingertips below her mouth. [character:balrog] appears on the span with spread wings and burning [prop:prop_fire_whip]. [character:ginzclone]&#x27;s crown sits just below [character:epicwizard]&#x27;s; [character:queendominique]&#x27;s eyeline sits below both human companions&#x27; eyelines. [character:epicwizard]&#x27;s and [character:ginzclone]&#x27;s crowns reach [character:balrog]&#x27;s waist; [character:queendominique]&#x27;s crown reaches [character:balrog]&#x27;s hip. Scorched slabs border the bridge. LIGHTING AND TIME: Eternal subterranean twilight illuminated from below by the intense fiery orange and crimson glow of the molten lava trench, accented by faint cool bioluminescent moss patches on high cavern walls.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a2431f-a689-7cbb-b45c-eecc2b11ac51" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a2431f-a689-7cbb-b45c-eecc2b11ac51" alt="case #4025" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_13</span>
+              <span class="mono">case #4025</span>
+            </div>
+            <div class="muted mono">kf repose · clip 5 · 2 chars · shot_15</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front-Left Quarter View Wide Shot of [character:epicwizard] on the near bridge facing [character:balrog], with [character:ginzclone] and [character:queendominique] on the ledge. [character:epicwizard] appears centered midground, smiling, left hand on hip and [prop:prop_gnarled_staff] in his right hand. [character:balrog] appears beyond, jaw arrested, wings spread, lowered [prop:prop_fire_whip] in its claw. [character:ginzclone] appears screen-left foreground, left hand extended and right hand on planted [prop:prop_traveler_staff]. [character:queendominique] appears screen-right foreground, clear cheek and sooty fingertips below her mouth. [character:ginzclone]&#x27;s crown sits just below [character:epicwizard]&#x27;s; [character:queendominique]&#x27;s eyeline sits below both human companions&#x27; eyelines. [character:epicwizard]&#x27;s and [character:ginzclone]&#x27;s crowns reach [character:balrog]&#x27;s waist; [character:queendominique]&#x27;s crown reaches [character:balrog]&#x27;s hip. The span leads toward the distant tunnel. LIGHTING AND TIME: Eternal subterranean twilight illuminated from below by the intense fiery orange and crimson glow of the molten lava trench, accented by faint cool bioluminescent moss patches on high cavern walls.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a2431f-a689-7cbb-b45c-eecc2b11ac51" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a2431f-a689-7cbb-b45c-eecc2b11ac51" alt="case #4024" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_13</span>
+              <span class="mono">case #4024</span>
+            </div>
+            <div class="muted mono">kf repose · clip 5 · 2 chars · shot_17</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front-Left Quarter View Wide Shot of [character:epicwizard] on the near bridge facing [character:balrog], with [character:ginzclone] and [character:queendominique] on the ledge. [character:epicwizard] appears centered midground, smiling, left hand on hip and [prop:prop_gnarled_staff] in his right hand. [character:balrog] appears beyond, jaw arrested, wings spread, lowered [prop:prop_fire_whip] in its claw. [character:ginzclone] appears screen-left foreground, left hand extended and right hand on planted [prop:prop_traveler_staff]. [character:queendominique] appears screen-right foreground, clear cheek and sooty fingertips below her mouth. [character:ginzclone]&#x27;s crown sits just below [character:epicwizard]&#x27;s; [character:queendominique]&#x27;s eyeline sits below both human companions&#x27; eyelines. [character:epicwizard]&#x27;s and [character:ginzclone]&#x27;s crowns reach [character:balrog]&#x27;s waist; [character:queendominique]&#x27;s crown reaches [character:balrog]&#x27;s hip. The span leads toward the distant tunnel. LIGHTING AND TIME: Eternal subterranean twilight illuminated from below by the intense fiery orange and crimson glow of the molten lava trench, accented by faint cool bioluminescent moss patches on high cavern walls.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a2431f-a689-7cbb-b45c-eecc2b11ac51" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a2431f-a689-7cbb-b45c-eecc2b11ac51" alt="case #4023" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_13</span>
+              <span class="mono">case #4023</span>
+            </div>
+            <div class="muted mono">kf repose · clip 5 · 2 chars · shot_19</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front-Left Quarter View Wide Shot of [character:epicwizard] on the near bridge facing [character:balrog], with [character:ginzclone] and [character:queendominique] on the ledge. [character:epicwizard] appears centered midground, smiling, left hand on hip and [prop:prop_gnarled_staff] in his right hand. [character:balrog] appears beyond, jaw arrested, wings spread, lowered [prop:prop_fire_whip] in its claw. [character:ginzclone] appears screen-left foreground, left hand extended and right hand on planted [prop:prop_traveler_staff]. [character:queendominique] appears screen-right foreground, clear cheek and sooty fingertips below her mouth. [character:ginzclone]&#x27;s crown sits just below [character:epicwizard]&#x27;s; [character:queendominique]&#x27;s eyeline sits below both human companions&#x27; eyelines. [character:epicwizard]&#x27;s and [character:ginzclone]&#x27;s crowns reach [character:balrog]&#x27;s waist; [character:queendominique]&#x27;s crown reaches [character:balrog]&#x27;s hip. The span leads toward the distant tunnel. LIGHTING AND TIME: Eternal subterranean twilight illuminated from below by the intense fiery orange and crimson glow of the molten lava trench, accented by faint cool bioluminescent moss patches on high cavern walls.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24320-3b8c-7ed2-b765-a66ce6984ffe" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24320-3b8c-7ed2-b765-a66ce6984ffe" alt="case #4022" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_0</span>
+              <span class="mono">case #4022</span>
+            </div>
+            <div class="muted mono">kf repose · clip 0 · brockfruitisland · shot_3</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Two Shot of [character:brockfruitisland] standing beside reclining [character:tomatina-baddie]. [character:brockfruitisland] appears screen-left in the midground with a confident expression, standing at the pool edge facing the lounger, hands free. [character:tomatina-baddie] appears screen-right in the midground with a relaxed expression, reclining on the white cushion facing [character:brockfruitisland], sunglasses in place and [prop:prop_cocktail_glass] in her right hand. Reclining [character:tomatina-baddie]&#x27;s crown lies below standing [character:brockfruitisland]&#x27;s belt. [prop:prop_wicker_tote] rests beside the lounger. Teak decking borders turquoise water, with the cabana screen beyond. LIGHTING AND TIME: Sunset golden hour transitioning to twilight, warm directional amber sun skimming low across the water, accented by soft warm LED string lighting and dancing orange firepit flames.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24320-3d5f-7a9f-bae9-f9dba85b4cd9" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24320-3d5f-7a9f-bae9-f9dba85b4cd9" alt="case #4021" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_16</span>
+              <span class="mono">case #4021</span>
+            </div>
+            <div class="muted mono">kf repose · clip 9 · 3 chars · shot_18</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Shot of [character:brockfruitisland] facing [character:meaneggplant] beside seated [character:tomatina-baddie]. [character:brockfruitisland] appears screen-left in the foreground with a contracted brow and clenched fists. [character:meaneggplant] appears screen-right in the midground with a cocky grin, [prop:prop_smartphone] lowered in his right hand. [character:tomatina-baddie] appears centered in the midground with a dismissive smile, arms crossed on the wicker seat. [character:meaneggplant]&#x27;s crown reaches [character:brockfruitisland]&#x27;s eyebrows. Seated [character:tomatina-baddie]&#x27;s crown lies near standing [character:brockfruitisland]&#x27;s belt and standing [character:meaneggplant]&#x27;s belt. [prop:prop_cocktail_glass] rests on the end table; [prop:prop_wicker_tote] rests beside the seat. Clear teak separates the standing rivals. LIGHTING AND TIME: Sunset golden hour transitioning to twilight, warm directional amber sun skimming low across the water, accented by soft warm LED string lighting and dancing orange firepit flames.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24331-04c5-76b3-bb36-ed0d72fc976d" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24331-04c5-76b3-bb36-ed0d72fc976d" alt="case #4020" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">—</span>
+              <span class="mono">case #4020</span>
+            </div>
+            <div class="muted mono">kf repose · clip 1 · 2 chars · shot_1</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Wide Shot of [character:nosfereaktu] lying rigidly and [character:queendominique] seated against the headboard. [character:queendominique] appears screen-left in the midground, gripping the comforter and facing [character:nosfereaktu], with wrinkles across [prop:prop_black_dress]. [character:nosfereaktu] appears screen-right in the midground, supine with hands crossed and eyes shut. Seated [character:queendominique]&#x27;s head is above supine [character:nosfereaktu]&#x27;s head. [prop:prop_velvet_pillow] rests below the left hip. The platform bed, headboard, crooked print, and ajar corridor door establish the room. LIGHTING AND TIME: Morning daylight filtering through sheer window drapes, casting warm directional shafts across the bed sheets with cool ambient fill in the room corners.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24331-04cb-7530-acde-ead621bd3a69" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24331-04cb-7530-acde-ead621bd3a69" alt="case #4019" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_9</span>
+              <span class="mono">case #4019</span>
+            </div>
+            <div class="muted mono">kf repose · clip 7 · queendominique · shot_12</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Two Shot of [character:queendominique] against the headboard and [character:nosfereaktu] upright beside her. [character:queendominique] appears screen-left in the midground with wide eyes, gripping the comforter and facing [character:nosfereaktu], wrinkles across [prop:prop_black_dress]. [character:nosfereaktu] appears screen-right in the midground with a crooked mouth, hands crossed and legs extended. Seated on the same mattress, [character:queendominique]&#x27;s eyeline sits below [character:nosfereaktu]&#x27;s. [prop:prop_velvet_pillow] rests below the left hip. The headboard and crooked print remain behind them. LIGHTING AND TIME: Morning daylight filtering through sheer window drapes, casting warm directional shafts across the bed sheets with cool ambient fill in the room corners.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24331-04cb-7530-acde-ead621bd3a69" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24331-04cb-7530-acde-ead621bd3a69" alt="case #4018" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_9</span>
+              <span class="mono">case #4018</span>
+            </div>
+            <div class="muted mono">kf repose · clip 7 · queendominique · shot_13</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Two Shot of [character:queendominique] against the headboard and [character:nosfereaktu] upright beside her. [character:queendominique] appears screen-left in the midground with wide eyes, gripping the comforter and facing [character:nosfereaktu], wrinkles across [prop:prop_black_dress]. [character:nosfereaktu] appears screen-right in the midground with a crooked mouth, hands crossed and legs extended. Seated on the same mattress, [character:queendominique]&#x27;s eyeline sits below [character:nosfereaktu]&#x27;s. [prop:prop_velvet_pillow] rests below the left hip. The headboard and crooked print remain behind them. LIGHTING AND TIME: Morning daylight filtering through sheer window drapes, casting warm directional shafts across the bed sheets with cool ambient fill in the room corners.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24331-04cb-7530-acde-ead621bd3a69" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24331-04cb-7530-acde-ead621bd3a69" alt="case #4017" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_9</span>
+              <span class="mono">case #4017</span>
+            </div>
+            <div class="muted mono">kf repose · clip 7 · queendominique · shot_14</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Two Shot of [character:queendominique] against the headboard and [character:nosfereaktu] upright beside her. [character:queendominique] appears screen-left in the midground with wide eyes, gripping the comforter and facing [character:nosfereaktu], wrinkles across [prop:prop_black_dress]. [character:nosfereaktu] appears screen-right in the midground with a crooked mouth, hands crossed and legs extended. Seated on the same mattress, [character:queendominique]&#x27;s eyeline sits below [character:nosfereaktu]&#x27;s. [prop:prop_velvet_pillow] rests below the left hip. The headboard and crooked print remain behind them. LIGHTING AND TIME: Morning daylight filtering through sheer window drapes, casting warm directional shafts across the bed sheets with cool ambient fill in the room corners.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24331-04cb-7530-acde-ead621bd3a69" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/5a260c3814a2c72aa7542555/01a24331-04cb-7530-acde-ead621bd3a69" alt="case #4016" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_9</span>
+              <span class="mono">case #4016</span>
+            </div>
+            <div class="muted mono">kf repose · clip 7 · queendominique · shot_15</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Two Shot of [character:queendominique] against the headboard and [character:nosfereaktu] upright beside her. [character:queendominique] appears screen-left in the midground with wide eyes, gripping the comforter and facing [character:nosfereaktu], wrinkles across [prop:prop_black_dress]. [character:nosfereaktu] appears screen-right in the midground with a crooked mouth, hands crossed and legs extended. Seated on the same mattress, [character:queendominique]&#x27;s eyeline sits below [character:nosfereaktu]&#x27;s. [prop:prop_velvet_pillow] rests below the left hip. The headboard and crooked print remain behind them. LIGHTING AND TIME: Morning daylight filtering through sheer window drapes, casting warm directional shafts across the bed sheets with cool ambient fill in the room corners.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24341-571c-7352-bd22-1b5533f40b1d" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24341-571c-7352-bd22-1b5533f40b1d" alt="case #4015" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_7</span>
+              <span class="mono">case #4015</span>
+            </div>
+            <div class="muted mono">kf repose · clip 2 · 4 chars · shot_10</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Wide Shot of [character:demontwink] across the counter from [character:bartender], with [character:patron] beside him and [character:extras] beyond. [character:demontwink] appears centered in the midground with one palm on the counter and one hand raised. [character:bartender] appears screen-left in the foreground, fists braced on the service rail. [character:patron] appears screen-right in the midground, leaning forward with a scowl. [character:extras] occupy the background dancefloor as numerous standing bodies. [character:demontwink]&#x27;s eyeline is below [character:bartender]&#x27;s, [character:patron]&#x27;s and [character:extras]&#x27;s; [character:bartender]&#x27;s is below [character:patron]&#x27;s and above [character:extras]&#x27;s; [character:extras]&#x27;s is below [character:patron]&#x27;s. [prop:prop_shaker] rests on the speed well and [prop:prop_shot_glasses] are stacked beside the sink. The service aisle is open beside the counter. LIGHTING AND TIME: Dark interior punctuated by sweeping cyan moving-head spotlights, pulsating violet strobe washes, and warm amber under-counter bar LED strips.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24341-5788-73ee-93ee-2091ba02f4cb" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24341-5788-73ee-93ee-2091ba02f4cb" alt="case #4014" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_13</span>
+              <span class="mono">case #4014</span>
+            </div>
+            <div class="muted mono">kf repose · clip 5 · 2 chars · shot_15</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Wide Shot of [character:demontwink] standing among [character:extras] at the dancefloor center. [character:demontwink] appears centered in the midground with a raised chin, empty hands and feet planted. [character:extras] appear around the midground and background as numerous standing dancers facing different partners. [character:demontwink]&#x27;s eyeline sits below [character:extras]&#x27;s standing eyelines. Chrome guardrails border the sunken floor, with the counter outside this dancefloor crop. LIGHTING AND TIME: Dark interior punctuated by sweeping cyan moving-head spotlights, pulsating violet strobe washes, and warm amber under-counter bar LED strips.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24343-18fe-745b-9923-6e1edbcf5767" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24343-18fe-745b-9923-6e1edbcf5767" alt="case #4013" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_10</span>
+              <span class="mono">case #4013</span>
+            </div>
+            <div class="muted mono">kf repose · clip 3 · 2 chars · shot_15</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front-Left Quarter View Medium Wide Two Shot of [character:satanrules] extending his left arm to [character:demontwink]&#x27;s guard near the ropes. [character:demontwink] appears screen-left in the midground with tightened mouth and sweat along his brow, facing [character:satanrules] with [prop:prop_twink_gloves] braced before his face. [character:satanrules] appears screen-right in the midground with chin tucked, facing and watching [character:demontwink], left [prop:prop_satan_gloves] touching the raised guard. [character:demontwink]&#x27;s crown reaches [character:satanrules]&#x27;s mouth. The top rope runs behind the guarded head, with faded blue padding farther along the perimeter. LIGHTING AND TIME: Artificial overhead lighting only; a square rig of high-intensity industrial lamps hangs directly overhead, casting cool white volumetric illumination onto the canvas with sharp downward falloff into absolute pitch-black darkness beyond the ropes.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24343-18f8-7ed8-ab8e-f7c60ae5f76b" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24343-18f8-7ed8-ab8e-f7c60ae5f76b" alt="case #4012" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_18</span>
+              <span class="mono">case #4012</span>
+            </div>
+            <div class="muted mono">kf repose · clip 5 · 2 chars · shot_25</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Two Shot of [character:demontwink] braced beneath close [character:satanrules] near the blue corner. [character:demontwink] appears screen-left in the midground with narrowed eyes and brow slick with sweat, facing [character:satanrules], [prop:prop_twink_gloves] inward. [character:satanrules] appears screen-right in the midground with spread mouth, leaning toward [character:demontwink], [prop:prop_satan_gloves] near his torso. Standing upright, [character:demontwink]&#x27;s crown reaches [character:satanrules]&#x27;s mouth; his lower frame places his head below that level. Clear canvas along the rope leads into the faded blue turnbuckle. LIGHTING AND TIME: Artificial overhead lighting only; a square rig of high-intensity industrial lamps hangs directly overhead, casting cool white volumetric illumination onto the canvas with sharp downward falloff into absolute pitch-black darkness beyond the ropes.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24343-aa4e-788b-9377-34b51852a86c" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24343-aa4e-788b-9377-34b51852a86c" alt="case #4011" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_0</span>
+              <span class="mono">case #4011</span>
+            </div>
+            <div class="muted mono">kf repose · clip 0 · satanrules · shot_3</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Two Shot of [character:satanrules] and [character:hadesofficial] standing across the pedestal. [character:satanrules] appears screen-left in the midground with a relaxed expression, facing and looking toward [character:hadesofficial], hands empty. [character:hadesofficial] appears screen-right in the midground with a stern expression, facing and looking toward [character:satanrules], hands empty. [character:hadesofficial]&#x27;s crown reaches [character:satanrules]&#x27;s eyebrows. [prop:prop_netherblade_sword] stands halfway embedded in the central pedestal. Cracked paving and the atmospheric rift surround the pedestal. LIGHTING AND TIME: Eternal hellfire twilight illuminated by orange subterranean magma light from ground cracks and the overhead glow of swirling violet and pastel magical vortexes.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24343-b3ac-7b6c-bfff-4d9923f8090f" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24343-b3ac-7b6c-bfff-4d9923f8090f" alt="case #4010" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_7</span>
+              <span class="mono">case #4010</span>
+            </div>
+            <div class="muted mono">kf repose · clip 3 · hadesofficial · shot_10</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Shot of [character:satanrules] and [character:hadesofficial] beside the pedestal with [character:rainbow_unicorn] on its elevated glitter cloud. [character:satanrules] appears screen-left in the midground with an uncertain expression and one hand behind his horn. [character:hadesofficial] appears screen-right in the midground with a tight jaw and upright sword, his tunic unmarked. [character:rainbow_unicorn] appears centered in the background with forelegs raised above the dueling ground. [character:hadesofficial]&#x27;s crown reaches [character:satanrules]&#x27;s eyebrows. [character:rainbow_unicorn]&#x27;s standing crown reaches [character:satanrules]&#x27;s shoulder, though its cloud elevates its reared body. [character:rainbow_unicorn]&#x27;s standing crown is below [character:hadesofficial]&#x27;s shoulder. [prop:prop_netherblade_sword] is held upright beside the empty pedestal. LIGHTING AND TIME: Eternal hellfire twilight illuminated by orange subterranean magma light from ground cracks and the overhead glow of swirling violet and pastel magical vortexes.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24343-b3ac-7b6c-bfff-4d9923f8090f" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24343-b3ac-7b6c-bfff-4d9923f8090f" alt="case #4009" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_7</span>
+              <span class="mono">case #4009</span>
+            </div>
+            <div class="muted mono">kf repose · clip 3 · hadesofficial · shot_12</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Shot of [character:satanrules] and [character:hadesofficial] beside the pedestal with [character:rainbow_unicorn] on its elevated glitter cloud. [character:satanrules] appears screen-left in the midground with an uncertain expression and one hand behind his horn. [character:hadesofficial] appears screen-right in the midground with a tight jaw and upright sword, his tunic unmarked. [character:rainbow_unicorn] appears centered in the background with forelegs raised above the dueling ground. [character:hadesofficial]&#x27;s crown reaches [character:satanrules]&#x27;s eyebrows. [character:rainbow_unicorn]&#x27;s standing crown reaches [character:satanrules]&#x27;s shoulder, though its cloud elevates its reared body. [character:rainbow_unicorn]&#x27;s standing crown is below [character:hadesofficial]&#x27;s shoulder. [prop:prop_netherblade_sword] is held upright beside the empty pedestal. LIGHTING AND TIME: Eternal hellfire twilight illuminated by orange subterranean magma light from ground cracks and the overhead glow of swirling violet and pastel magical vortexes.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24343-b3ac-7b6c-bfff-4d9923f8090f" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24343-b3ac-7b6c-bfff-4d9923f8090f" alt="case #4008" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_7</span>
+              <span class="mono">case #4008</span>
+            </div>
+            <div class="muted mono">kf repose · clip 3 · hadesofficial · shot_15</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Shot of [character:satanrules] and [character:hadesofficial] beside the pedestal with [character:rainbow_unicorn] on its elevated glitter cloud. [character:satanrules] appears screen-left in the midground with an uncertain expression and one hand behind his horn. [character:hadesofficial] appears screen-right in the midground with a tight jaw and upright sword, his tunic unmarked. [character:rainbow_unicorn] appears centered in the background with forelegs raised above the dueling ground. [character:hadesofficial]&#x27;s crown reaches [character:satanrules]&#x27;s eyebrows. [character:rainbow_unicorn]&#x27;s standing crown reaches [character:satanrules]&#x27;s shoulder, though its cloud elevates its reared body. [character:rainbow_unicorn]&#x27;s standing crown is below [character:hadesofficial]&#x27;s shoulder. [prop:prop_netherblade_sword] is held upright beside the empty pedestal. LIGHTING AND TIME: Eternal hellfire twilight illuminated by orange subterranean magma light from ground cracks and the overhead glow of swirling violet and pastel magical vortexes.</pre>
+          </div>
+        </article>
+        <article class="repose">
+          <div class="repose-media"><a href="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24343-a96e-7051-b53c-307ee338da54" target="_blank" rel="noopener"><img src="https://s3.amazonaws.com/signal-prod-01/bots/677f1883f8e1a6e3703a7394/01a24343-a96e-7051-b53c-307ee338da54" alt="case #4007" loading="lazy"></a></div>
+          <div class="repose-meta">
+            <div class="repose-title">
+              <span class="pill">kf_image_22</span>
+              <span class="mono">case #4007</span>
+            </div>
+            <div class="muted mono">kf repose · clip 10 · hadesofficial · shot_26</div>
+            <div class="desc-label">Target description</div>
+            <pre class="desc">Front Medium Wide Two Shot of [character:satanrules] and [character:hadesofficial] alongside each other on the gateward paving. [character:satanrules] appears screen-left in the midground with a broad grin, empty hands lowered and torso angled toward the gates. [character:hadesofficial] appears screen-right in the midground with a thin mouth, lowered hands, clean mantle and residual glitter on his tunic. [character:hadesofficial]&#x27;s crown reaches [character:satanrules]&#x27;s eyebrows. [prop:prop_netherblade_sword] is embedded in the pedestal behind their position. The gateward route lies open. LIGHTING AND TIME: Eternal hellfire twilight illuminated by orange subterranean magma light from ground cracks and the overhead glow of swirling violet and pastel magical vortexes.</pre>
+          </div>
+        </article>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
